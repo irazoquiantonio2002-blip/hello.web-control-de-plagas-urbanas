@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control de Plagas Urbanas | Fumigación con Licencia COFEPRIS</title>
+  <meta name="description" content="Control de Plagas Urbanas: erradicación y control de fauna nociva para hogares y empresas. Roedores, cucarachas, mosquitos y más, con licencia sanitaria COFEPRIS y productos seguros. Solicita tu diagnóstico gratis por WhatsApp.">
+  <meta name="keywords" content="control de plagas, fumigación, control de roedores, control de cucarachas, control de mosquitos, licencia COFEPRIS, fauna nociva, fumigación hogares y empresas">
+  <meta property="og:title" content="Control de Plagas Urbanas | Fumigación con Licencia COFEPRIS">
+  <meta property="og:description" content="Soluciones profesionales y seguras contra roedores e insectos, para hogares y empresas. Licencia sanitaria COFEPRIS. Diagnóstico gratis por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="imagenes/badge-cofepris.png" type="image/png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExterminatingService",
+    "name": "Control de Plagas Urbanas",
+    "description": "Servicio especializado en la erradicación y control de fauna nociva en entornos urbanos: roedores e insectos, para hogares y empresas. Respaldado por licencia sanitaria COFEPRIS.",
+    "image": "imagenes/flyer-cofepris.jpg",
+    "telephone": "+529817507197",
+    "areaServed": "Península de Yucatán, México",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-bulb"></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <span class="loader-text">Cargando...</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Control de Plagas Urbanas — inicio">
+          <div class="nav-logo-icon" aria-hidden="true"></div>
+          <div class="nav-logo-copy">
+            <span>Control de Plagas</span>
+            <span>Urbanas</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="#why">Por Qué Elegirnos</a></li>
+            <li><a href="#ambientes">Servicios</a></li>
+            <li><a href="#proceso">Cómo Trabajamos</a></li>
+            <li><a href="#producto">Garantías</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="#contacto" class="btn-gold nav-cta" style="font-size:13px; padding:12px 26px;">
+          Diagnóstico Gratis
+        </a>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mob-menu" aria-label="Menú móvil">
+      <a href="#why">Por Qué Elegirnos</a>
+      <a href="#ambientes">Servicios</a>
+      <a href="#proceso">Cómo Trabajamos</a>
+      <a href="#producto">Garantías</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto">Diagnóstico Gratis →</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Parallax background image (fixed) -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <!-- Dark overlays -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <!-- Grid texture -->
+      <div class="hero-grid" aria-hidden="true"></div>
+      <!-- Canvas particle orbs -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Light shafts -->
+      <div class="hero-rays" aria-hidden="true">
+        <div class="hero-ray r1"></div>
+        <div class="hero-ray r2"></div>
+        <div class="hero-ray r3"></div>
+        <div class="hero-ray r4"></div>
+        <div class="hero-ray r5"></div>
+      </div>
+      <!-- Film grain overlay -->
+      <div class="hero-grain" aria-hidden="true"></div>
+      <!-- One-shot scan reveal -->
+      <div class="hero-scanline" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Live badge -->
+          <div class="hero-badge" id="hero-badge" aria-hidden="true">
+            <div class="badge-dot"></div>
+            Licencia Sanitaria COFEPRIS · Hogares y Empresas
+          </div>
+
+          <!-- Animated title -->
+          <h1 class="hero-title" id="hero-heading">
+            <span class="line"><span>Diagnostica.</span></span>
+            <span class="line"><span>Elimina.</span></span>
+            <span class="line"><span class="accent">Vive sin plagas.</span></span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-sub" id="hero-sub">
+            En <strong>Control de Plagas Urbanas</strong> erradicamos roedores e insectos con soluciones seguras y efectivas, respaldadas por licencia sanitaria COFEPRIS, para el hogar y la empresa.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="https://wa.me/529817507197?text=Hola%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratis%20para%20control%20de%20plagas."
+               target="_blank" rel="noopener noreferrer" class="btn-gold">
+              Solicita tu Diagnóstico Gratis
+              <i class="fa-solid fa-arrow-right" style="font-size:12px;"></i>
+            </a>
+            <a href="#ambientes" class="btn-outline">
+              <i class="fa-solid fa-bug-slash" style="font-size:15px; color:var(--gray);"></i>
+              Ver Nuestros Servicios
+            </a>
+          </div>
+
+          <!-- Trust bar -->
+          <div class="hero-trust" id="hero-trust" aria-label="Credenciales">
+            <div class="trust-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              Licencia COFEPRIS
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-leaf"></i>
+              Productos Seguros
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-building"></i>
+              Hogares y Empresas
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-brands fa-whatsapp"></i>
+              Respuesta por WhatsApp
+            </div>
+          </div>
+
+        </div><!-- /.hero-content -->
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-mouse-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner" id="marquee"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         WHY — Features
+    ══════════════════════════════════════════════════ -->
+    <section id="why" aria-labelledby="why-heading">
+      <div class="container">
+
+        <div class="why-header">
+          <div class="reveal">
+            <div class="label">La diferencia Control de Plagas Urbanas</div>
+            <h2 class="why-quote" id="why-heading">
+              No solo fumigamos…
+              <em> erradicamos el problema de raíz.</em>
+            </h2>
+          </div>
+          <p class="why-sub reveal d2">
+            Combinamos experiencia profesional, licencia sanitaria vigente y productos seguros para ofrecer soluciones reales de control de plagas en hogares y empresas.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="f-card reveal">
+            <div class="f-num" aria-hidden="true">01</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Licencia Sanitaria COFEPRIS</h3>
+            <p>Operamos con el respaldo oficial de la Comisión Federal para la Protección contra Riesgos Sanitarios.</p>
+          </div>
+
+          <div class="f-card reveal d1">
+            <div class="f-num" aria-hidden="true">02</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <h3>Productos Seguros</h3>
+            <p>Aplicamos tratamientos formulados para proteger a tu familia, tus mascotas y tu equipo de trabajo.</p>
+          </div>
+
+          <div class="f-card reveal d2">
+            <div class="f-num" aria-hidden="true">03</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h3>Diagnóstico a la Medida</h3>
+            <p>Evaluamos cada caso — hogar o empresa — para aplicar el tratamiento correcto contra la plaga específica.</p>
+          </div>
+
+          <div class="f-card reveal d3">
+            <div class="f-num" aria-hidden="true">04</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-file-contract"></i>
+            </div>
+            <h3>Garantía por Escrito</h3>
+            <p>Seguimiento y garantía sobre el servicio realizado, para tu tranquilidad total.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         AMBIENTES — Servicios
+    ══════════════════════════════════════════════════ -->
+    <section id="ambientes" aria-labelledby="amb-heading">
+      <div class="container">
+
+        <div class="ambientes-top">
+          <div class="reveal">
+            <div class="label">Nuestros Servicios</div>
+            <h2 class="section-title" id="amb-heading">
+              Una solución para cada plaga,<br>
+              <span class="gold">el mismo compromiso contigo</span>
+            </h2>
+            <p style="color:var(--gray); margin-top:16px; font-size:15.5px; max-width:440px; line-height:1.7;">
+              Identificamos la plaga y aplicamos el tratamiento adecuado para tu hogar o negocio.
+            </p>
+          </div>
+          <div class="reveal d2">
+            <span class="ambiente-pill">¿Cuál te preocupa?</span>
+          </div>
+        </div>
+
+        <div class="ambientes-grid">
+
+          <!-- Roedores -->
+          <div class="amb-card reveal">
+            <img class="amb-img"
+              src="imagenes/icono-rata.jpg"
+              alt="Icono de prohibición de roedores — servicio de control de roedores">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(226,59,46,0.15); border-color:rgba(226,59,46,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-shield-halved" style="color:var(--red-light);"></i>
+              </div>
+              <h3>Control de Roedores</h3>
+              <p>Ratas y ratones fuera de tu hogar o negocio, con métodos seguros y efectivos.</p>
+              <div class="amb-temp">Hogares y Empresas · Diagnóstico Gratis</div>
+            </div>
+          </div>
+
+          <!-- Insectos rastreros -->
+          <div class="amb-card reveal d1">
+            <img class="amb-img"
+              src="imagenes/icono-cucaracha.jpg"
+              alt="Icono de prohibición de cucarachas — servicio de control de insectos rastreros">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(240,180,41,0.15); border-color:rgba(240,180,41,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-bug" style="color:var(--gold-light);"></i>
+              </div>
+              <h3>Insectos Rastreros</h3>
+              <p>Cucarachas, hormigas y otros insectos rastreros, eliminados de raíz.</p>
+              <div class="amb-temp">Hogares y Empresas · Diagnóstico Gratis</div>
+            </div>
+          </div>
+
+          <!-- Insectos voladores -->
+          <div class="amb-card reveal d2">
+            <img class="amb-img"
+              src="imagenes/icono-mosquito.jpg"
+              alt="Icono de prohibición de mosquitos — servicio de control de insectos voladores">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(76,175,109,0.15); border-color:rgba(76,175,109,0.4);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-mosquito" style="color:var(--green);"></i>
+              </div>
+              <h3>Insectos Voladores</h3>
+              <p>Mosquitos, moscas y avispas bajo control, para espacios más seguros.</p>
+              <div class="amb-temp">Cotiza por WhatsApp</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PROCESO — Cómo trabajamos
+    ══════════════════════════════════════════════════ -->
+    <section id="proceso" aria-labelledby="proceso-heading">
+      <div class="container">
+
+        <div class="proceso-header reveal">
+          <div class="label">Cómo trabajamos</div>
+          <h2 class="section-title" id="proceso-heading">
+            De la plaga al <span class="gold">problema resuelto</span>
+          </h2>
+          <p>Un proceso claro y sin sorpresas, en solo 3 pasos.</p>
+        </div>
+
+        <div class="proceso-grid">
+
+          <div class="proceso-step reveal">
+            <div class="step-number">Paso 01</div>
+            <h3>Diagnóstico y Cotización</h3>
+            <p>Nos escribes por WhatsApp, nos cuentas tu caso y te damos una cotización clara, sin costo.</p>
+          </div>
+
+          <div class="proceso-step reveal d1">
+            <div class="step-number">Paso 02</div>
+            <h3>Tratamiento Especializado</h3>
+            <p>Aplicamos el tratamiento adecuado contra la plaga, con productos seguros y licencia sanitaria COFEPRIS.</p>
+          </div>
+
+          <div class="proceso-step reveal d2">
+            <div class="step-number">Paso 03</div>
+            <h3>Seguimiento y Garantía</h3>
+            <p>Damos seguimiento al servicio realizado y garantía por escrito, para tu tranquilidad.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PRODUCTO — Garantías del servicio
+    ══════════════════════════════════════════════════ -->
+    <section id="producto" aria-labelledby="prod-heading">
+      <div class="container">
+        <div class="producto-wrap">
+
+          <!-- Info -->
+          <div class="reveal">
+            <div class="label">Garantías del Servicio</div>
+            <h2 class="section-title" id="prod-heading">
+              Tranquilidad respaldada,<br>
+              <span class="gold">de principio a fin</span>
+            </h2>
+            <p class="producto-lead">
+              Queremos que confíes en el proceso. Esto es lo que respalda cada servicio de Control de Plagas Urbanas.
+            </p>
+
+            <ul class="feature-rows" aria-label="Garantías del servicio">
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                  <h4>Licencia Sanitaria COFEPRIS</h4>
+                  <p>Respaldo oficial de sanidad para todos nuestros tratamientos.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-leaf"></i></div>
+                <div>
+                  <h4>Productos Seguros</h4>
+                  <p>Formulaciones pensadas para proteger a niños y mascotas cuando se siguen las indicaciones.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div>
+                  <h4>Diagnóstico Personalizado</h4>
+                  <p>Evaluamos tu hogar o empresa antes de definir el tratamiento a aplicar.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-file-contract"></i></div>
+                <div>
+                  <h4>Seguimiento y Garantía</h4>
+                  <p>Acompañamiento posterior al servicio, con garantía por escrito.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="specs-bar" role="list" aria-label="Datos rápidos del servicio">
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">COFEPRIS</span>
+                <span class="spec-name">Licencia Vigente</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">100%</span>
+                <span class="spec-name">Productos Seguros</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">Hogares</span>
+                <span class="spec-name">y Empresas</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">WhatsApp</span>
+                <span class="spec-name">Contacto Directo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual -->
+          <div class="reveal d2">
+            <div class="panel-scene">
+              <div class="led-panel-body"
+                   role="img" aria-label="Sello de licencia sanitaria COFEPRIS de Control de Plagas Urbanas">
+              </div>
+              <div class="p-badge pb-tl" aria-hidden="true">
+                <div class="p-badge-dot"></div>
+                Licencia Sanitaria Vigente
+              </div>
+              <div class="p-badge pb-br" aria-hidden="true">
+                <i class="fa-solid fa-check" style="color:var(--gold);"></i>
+                COFEPRIS
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         STATS
+    ══════════════════════════════════════════════════ -->
+    <section id="stats" aria-label="Datos clave del servicio">
+      <div class="container">
+        <div class="stats-grid reveal" role="list">
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="100" data-suffix="%"
+                 aria-label="100% licencia sanitaria COFEPRIS">0</div>
+            <div class="stat-lbl">Licencia Sanitaria<br>COFEPRIS</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="4" data-suffix=""
+                 aria-label="4 servicios especializados">0</div>
+            <div class="stat-lbl">Servicios<br>Especializados</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num" aria-label="atención a hogares y empresas">Hogares</div>
+            <div class="stat-lbl">y Empresas<br>Atendidas</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num" aria-label="contacto directo por WhatsApp">WhatsApp</div>
+            <div class="stat-lbl">Respuesta<br>Directa</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         SECTORES — A quién atendemos
+    ══════════════════════════════════════════════════ -->
+    <section id="sectores" aria-labelledby="sec-heading">
+      <div class="container">
+
+        <div class="sectores-hdr reveal">
+          <div class="label">Cobertura</div>
+          <h2 class="section-title" id="sec-heading">
+            Soluciones para cada <span class="gold">tipo de espacio</span>
+          </h2>
+          <p>Atendemos hogares y empresas con la misma atención al detalle.</p>
+        </div>
+
+        <div class="sectores-grid" role="list">
+          <div class="sector-card reveal" role="listitem">
+            <i class="fa-solid fa-house sector-icon" aria-hidden="true"></i>
+            <h3>Hogares</h3>
+          </div>
+          <div class="sector-card reveal d1" role="listitem">
+            <i class="fa-solid fa-utensils sector-icon" aria-hidden="true"></i>
+            <h3>Restaurantes</h3>
+          </div>
+          <div class="sector-card reveal d2" role="listitem">
+            <i class="fa-solid fa-building sector-icon" aria-hidden="true"></i>
+            <h3>Oficinas y Comercios</h3>
+          </div>
+          <div class="sector-card reveal d3" role="listitem">
+            <i class="fa-solid fa-warehouse sector-icon" aria-hidden="true"></i>
+            <h3>Bodegas e Industria</h3>
+          </div>
+          <div class="sector-card reveal d4" role="listitem">
+            <i class="fa-solid fa-school sector-icon" aria-hidden="true"></i>
+            <h3>Escuelas y Guarderías</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO
+    ══════════════════════════════════════════════════ -->
+    <section id="contacto" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <div class="contact-hdr reveal">
+          <div class="label">Contacto</div>
+          <h2 class="section-title" id="contact-heading">
+            Agenda tu <span class="gold">diagnóstico gratis</span>
+          </h2>
+          <p>Cuéntanos tu problema de plagas. Te respondemos de inmediato por WhatsApp.</p>
+        </div>
+
+        <div class="contact-box reveal">
+
+          <!-- Info panel -->
+          <div class="contact-info">
+            <h3>Atención Personalizada</h3>
+            <p class="ci-sub">Control de Plagas Urbanas — soluciones profesionales con licencia sanitaria COFEPRIS para hogares y empresas.</p>
+
+            <ul class="ci-list">
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Zona de Cobertura</h4>
+                  <p>Servicio a domicilio para hogares y empresas en la Península de Yucatán.</p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Horario de Atención</h4>
+                  <p>Escríbenos por WhatsApp y te respondemos a la brevedad para agendar tu visita.</p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Licencia Sanitaria</h4>
+                  <p>Servicio respaldado por licencia sanitaria COFEPRIS.</p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>WhatsApp</h4>
+                  <p>Cotización y diagnóstico sin costo.</p>
+                  <a href="https://wa.me/529817507197" target="_blank"
+                     rel="noopener noreferrer" class="ci-wa-link">
+                    Abrir chat →
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div><!-- /.contact-info -->
+
+          <!-- Form -->
+          <div class="contact-form-wrap">
+            <h3>Solicitar Diagnóstico Gratis</h3>
+            <form id="wa-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="f-name">Tu nombre</label>
+                  <input type="text" id="f-name" class="form-control"
+                         placeholder="Ej. María González" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-interest">¿Qué plaga te preocupa?</label>
+                  <select id="f-interest" class="form-control">
+                    <option>Roedores (ratas / ratones)</option>
+                    <option>Cucarachas y hormigas</option>
+                    <option>Mosquitos y moscas</option>
+                    <option>Fumigación general</option>
+                    <option>Otro / No estoy segura</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="f-msg">Cuéntanos tu caso</label>
+                <textarea id="f-msg" class="form-control" rows="4" required
+                          placeholder="Tipo de espacio (casa, oficina, restaurante...), dónde ves la plaga, urgencia, etc."></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Solicitar Diagnóstico por WhatsApp
+              </button>
+              <p class="form-note">
+                Al enviar serás redirigido a WhatsApp con tu información para agendar tu diagnóstico gratuito.
+              </p>
+            </form>
+          </div>
+
+        </div><!-- /.contact-box -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Control de Plagas Urbanas.</span>
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Control de Plagas Urbanas. Todos los derechos reservados.
+        </p>
+        <div class="footer-socials">
+          <a href="https://wa.me/529817507197" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING WHATSAPP
+  ══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/529817507197?text=Hola%2C%20visit%C3%A9%20su%20sitio%20web%20de%20Control%20de%20Plagas%20Urbanas%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20diagn%C3%B3stico%20gratuito."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-btn" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
